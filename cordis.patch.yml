@@ -1,0 +1,9 @@
+- insert:
+    - id: chat-history-yousee
+      name: '@local/chat-history-yousee'
+      config:
+        titleTimeoutMs: 2500
+        sessionTimeoutMs: 4000
+        listTimeoutMs: 5000
+        httpTimeoutMs: 12000
+        concurrency: 4
